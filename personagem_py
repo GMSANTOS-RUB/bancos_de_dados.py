@@ -1,0 +1,23 @@
+class Personagem:
+    def __init__(self, nome, idade, classe, vida, habilidade_especial):
+        self.nome = nome  # Atributo: nome do personagem
+        self.idade = idade  # Atributo: idade
+        self.classe = classe  # Atributo: classe (como Guerreiro, Mago, etc)
+        self.vida = vida  # Atributo: vida do personagem
+        self.habilidade_especial = habilidade_especial  # Atributo: habilidade especial do personagem
+    
+    def exibir_informacoes(self):
+        return f"Nome: {self.nome}, Idade: {self.idade}, Classe: {self.classe}, Vida: {self.vida}, Habilidade Especial: {self.habilidade_especial}"
+    
+    def atacar(self, inimigo):
+        print(f"{self.nome} atacou {inimigo}!")
+    
+    def defender(self):
+        print(f"{self.nome} se defendeu do ataque!")
+    
+    def usar_habilidade_especial(self):
+        print(f"{self.nome} usou a habilidade especial: {self.habilidade_especial}!")
+    
+    def curar(self, pontos):
+        self.vida += pontos
+        print(f"{self.nome} curou {pontos} pontos de vida. Vida atual: {self.vida}")
